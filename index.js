@@ -1,8 +1,6 @@
-/* ---- Show current year in footer ---- */
 document.getElementById("year").innerHTML = new Date().getFullYear();
 
 
-/* ---- Show / hide Future Ideas box ---- */
 function toggleIdeas() {
   var box = document.getElementById("ideaBox");
   var btn = document.getElementById("ideasBtn");
@@ -17,7 +15,6 @@ function toggleIdeas() {
 }
 
 
-/* ---- Contact form validation ---- */
 function sendMessage() {
   var name = document.getElementById("name").value;
   var email = document.getElementById("email").value;
@@ -43,7 +40,6 @@ function sendMessage() {
     return false;
   }
 
-  // Build a mailto link and open it
   var subject = "Message from " + name;
   var body = "Name: " + name + "\nEmail: " + email + "\n\n" + message;
 

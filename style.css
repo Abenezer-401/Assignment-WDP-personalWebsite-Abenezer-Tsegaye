@@ -1,11 +1,9 @@
-/* ---- PAGE ---- */
 body {
   font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
   background-color: #5555997e;
   color: #222;
 }
 
-/* ---- HEADER / NAV ---- */
 .header {
   background-color: #2c3e50;
   text-align: center;
@@ -23,12 +21,6 @@ body {
   border-radius: 4px;
 }
 
-/* .header .logo {
-  font-size: 20px;
-  margin-right: 20px;
-} */
-
-/* ---- HERO ---- */
 .MeAndMyPhoto {
   background-color: white;
   text-align: center;
@@ -74,7 +66,6 @@ body {
   background-color: #a29ef5;
 }
 
-/* ---- SECTIONS ---- */
 .section {
   background-color: white;
   max-width: 900px;
@@ -100,7 +91,6 @@ body {
   color: #4f46e5;
 }
 
-/* ---- TABLES ---- */
 table {
   width: 100%;
   border-collapse: collapse;
@@ -123,7 +113,6 @@ tr:hover {
   background-color: #f4f4ff;
 }
 
-/* ---- PROJECT CARDS ---- */
 .project {
   display: inline-block;
   width: 250px;
@@ -181,7 +170,6 @@ tr:hover {
   font-weight: bold;
 }
 
-/* ---- IDEAS BOX ---- */
 #ideaBox {
   margin-top: 15px;
   padding: 15px;
@@ -204,7 +192,6 @@ button:hover {
   background-color: #3b34c9;
 }
 
-/* ---- CONTACT FORM ---- */
 form input[type="text"],
 form input[type="email"],
 form textarea {
@@ -234,13 +221,4 @@ form input[type="submit"]:hover {
 #formStatus {
   color: #166534;
   font-weight: bold;
-}
-
-/* ---- FOOTER ---- */
-.footer {
-  background-color: #2c3e50;
-  color: white;
-  text-align: center;
-  padding: 15px;
-  margin-top: 20px;
 }

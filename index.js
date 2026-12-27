@@ -1,6 +1,11 @@
-document.getElementById("year").innerHTML = new Date().getFullYear();
+/* ---- Show current year in footer ---- */
+var yearEl = document.getElementById("year");
+if (yearEl) {
+  yearEl.innerHTML = new Date().getFullYear();
+}
 
 
+/* ---- Show / hide Future Ideas box (only on ideas.html) ---- */
 function toggleIdeas() {
   var box = document.getElementById("ideaBox");
   var btn = document.getElementById("ideasBtn");
@@ -15,6 +20,11 @@ function toggleIdeas() {
 }
 
 
+/* ---- Contact form validation (only on contact.php) ----
+   Validates the fields on the client side.
+   If everything is fine, returns true, so the form
+   submits normally to PHP.
+*/
 function sendMessage() {
   var name = document.getElementById("name").value;
   var email = document.getElementById("email").value;
@@ -40,15 +50,5 @@ function sendMessage() {
     return false;
   }
 
-  var subject = "Message from " + name;
-  var body = "Name: " + name + "\nEmail: " + email + "\n\n" + message;
-
-  window.location.href = "mailto:abenezeredu2018@gmail.com" +
-    "?subject=" + encodeURIComponent(subject) +
-    "&body=" + encodeURIComponent(body);
-
-  document.getElementById("formStatus").innerHTML =
-    "Your email app is opening. Thank you, " + name + "!";
-
-  return false;
+  return true;   // all good -> form submits to contact.php
 }

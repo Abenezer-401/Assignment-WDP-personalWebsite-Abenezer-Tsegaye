@@ -20,10 +20,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
 
     $entry  = "----\n";
-    $entry .= "Name: "    . $name    . "\n";
-    $entry .= "Email: "   . $email   . "\n";
-    $entry .= "Message: " . $message . "\n";
-    $entry .= "Date: "    . date("Y-m-d H:i:s") . "\n\n";
+    $entry = $entry."Name: "    . $name    . "\n";
+    $entry = $entry."Email: "   . $email   . "\n";
+    $entry = $entry."Message: " . $message . "\n";
+    $entry = $entry."Date: "    . date("Y-m-d H:i:s") . "\n\n";
 
     file_put_contents($dataDir . "/messages.txt", $entry, FILE_APPEND);
 
@@ -34,8 +34,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Abenezer Tsegaye — Contact</title>
-  <link rel="stylesheet" href="css/style.css">
+  <title>Abenezer Tsegaye - Contact</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -46,14 +46,15 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   <a href="projects.html">Projects</a>
   <a href="ideas.html">Ideas</a>
   <a href="education.html">Education</a>
-  <a href="contact.php" class="active">Contact</a>
+  <a href="contact.php class="active"">Contact</a>
 </div>
 
 <div class="section">
   <h2>Contact Me</h2>
   <p>
-    If you'd like to get in touch — about a project, an idea, or just to say hello —
-    use any of the details below, or send a message with the form.
+    If you'd like to get in touch - about a project, an idea, or just to say hello -
+    use any of the details below, with the common platforms...<br>
+    or send a message with the form.
   </p>
 
   <table cellpadding="10" cellspacing="5">
@@ -75,7 +76,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     </tr>
     <tr>
       <td>LinkedIn</td>
-      <td><a href="#">Coming soon</a></td>
+      <td><a href="https://www.linkedin.com/in/abenezer-tsegaye-284b97430/?lipi=urn%3Ali%3Apage%3Ap_mwlite_feed%3BBzGWiw9kRVeY3HFOgLDgUw%3D%3D" target="_blank">linkedin.com/in/abenezer-tsegaye</a></td>
     </tr>
     <tr>
       <td>Location</td>
@@ -116,21 +117,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       <input type="submit" value="Send Message">
     </p>
   </form>
-</div>
-
-<div class="section">
-  <h2>Response Time</h2>
-  <p>
-    I usually check my email once a day. If you're reaching out about something
-    specific — a project, a question, or a collaboration — a short subject line
-    helps me reply faster.
+    <p>
+I will see it and I send you my response in email, Okay...
   </p>
 </div>
 
-<div class="footer">
-  <p>&copy; <span id="year"></span> Abenezer Tsegaye · HTML, CSS &amp; JavaScript</p>
-</div>
 
-<script src="js/script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

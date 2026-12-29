@@ -4,3 +4,21 @@ Email: abenezereth2015@gmail.com
 Message: I am testing is the backend php working
 Date: 2026-12-28 13:10:26
 
+----
+Name: Instructor
+Email: instructorWDP2019@gmail.com
+Message: Student Abenezer, have the text arrived to you.
+Date: 2026-12-29 00:33:25
+
+----
+Name: Instructor
+Email: instructorWDP2019@gmail.com
+Message: Student Abenezer, have the text arrived to you.
+Date: 2026-12-29 00:35:12
+
+----
+Name: Instructor
+Email: instructorWDP2019@gmail.com
+Message: is it still working
+Date: 2026-12-29 04:30:58
+

@@ -122,7 +122,10 @@ I will see it and I send you my response in email, Okay...
   </p>
 </div>
 
+<div class="footer">
+  <p><span id="month"></span> <span id="year"></span></p>
+</div>
 
-<script src="script.js"></script>
+<script src="index.js"></script>
 </body>
 </html>

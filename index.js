@@ -1,15 +1,17 @@
-var yearEl = document.getElementById("year");
-if (yearEl) {
-  yearEl.innerHTML = new Date().getFullYear();
-}
+var yearEL = document.getElementById("year");
+var monthEL = document.getElementById("month");
 
-function toggleIdeasA() {
+month.innerHTML = new Date().toLocaleString("en-US", { month: "short" });
+yearEL.innerHTML = new Date().getFullYear();
+
+
+function toggleIdeas() {
   var box = document.getElementById("ideaBox");
   var btn = document.getElementById("ideasBtn");
 
   if (box.style.display == "none") {
     box.style.display = "block";
-    btn.innerHTML = "Hide Ideas";
+    btn.innerHTML = "hide";
   } else {
     box.style.display = "none";
     btn.innerHTML = "Show Ideas";

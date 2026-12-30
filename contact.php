@@ -13,7 +13,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $error = "Please enter a valid email address. with @gmail.com, or anything";
   } else {
 
-    $dataDir = __DIR__ . "/data";
+    $dataDir = __DIR__ . "/data-messages";
     if (!is_dir($dataDir)) {
       mkdir($dataDir);
     }
@@ -27,8 +27,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     file_put_contents($dataDir."/messages.txt", $entry, FILE_APPEND);
 
-    $sent = true;
-  }
+    header("Location: contact.php?sent=1");
+    exit;
+    if (isset($_GET["sent"]) && $_GET["sent"] == "1") {
+        $sent = true;
+        }        
+      }
 }
 ?>
 <!DOCTYPE html>

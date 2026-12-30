@@ -10,7 +10,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   if ($name == "" || $email == "" || $message == "") {
     $error = "Please fill in all fields.";
   } elseif (strpos($email, "@") === false) {
-    $error = "Please enter a valid email address.";
+    $error = "Please enter a valid email address. with @gmail.com, or anything";
   } else {
 
     $dataDir = __DIR__ . "/data";
@@ -25,7 +25,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     $entry = $entry."Message: " . $message . "\n";
     $entry = $entry."Date: "    . date("Y-m-d H:i:s") . "\n\n";
 
-    file_put_contents($dataDir . "/messages.txt", $entry, FILE_APPEND);
+    file_put_contents($dataDir."/messages.txt", $entry, FILE_APPEND);
 
     $sent = true;
   }
@@ -40,13 +40,13 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <body>
 
 <div class="header">
-  <a href="index.html" class="logo">Abenezer</a>
+  <a href="index.html">Abenezer</a>
   <a href="about.html">About</a>
   <a href="skills.html">Skills</a>
   <a href="projects.html">Projects</a>
   <a href="ideas.html">Ideas</a>
   <a href="education.html">Education</a>
-  <a href="contact.php class="active"">Contact</a>
+  <a href="contact.php">Contact</a>
 </div>
 
 <div class="section">

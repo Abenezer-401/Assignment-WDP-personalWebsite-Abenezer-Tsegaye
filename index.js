@@ -18,6 +18,19 @@ function toggleIdeas() {
   }
 }
 
+function toggleHobbyProjects() {
+  var hobbyProjects = document.getElementById("hobbyProjectsH");
+  var hobbyProjectsBtn = document.getElementById("hobbyProjectsBtnH");
+
+  if (hobbyProjects.style.display == "none") {
+    hobbyProjects.style.display = "block";
+    hobbyProjectsBtn.innerHTML = "hide...";
+  } else {
+    hobbyProjects.style.display = "none";
+    hobbyProjectsBtn.innerHTML = "show hobby projects";
+  }
+}
+
 function sendMessage() {
   var name = document.getElementById("name").value;
   var email = document.getElementById("email").value;
